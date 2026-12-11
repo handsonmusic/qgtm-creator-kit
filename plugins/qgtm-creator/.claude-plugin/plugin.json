@@ -1,7 +1,8 @@
 {
   "name": "qgtm-creator",
-  "version": "2026.12.11",
-  "description": "QGTM Creator Kit: AI Series Director and other QGTM skills for writing AI film and series prompts, run through your QGTM Content credits.",
+  "displayName": "QGTM Creator",
+  "version": "2026.1211.942",
+  "description": "QGTM Creator Kit: the AI Series Director skill for writing AI film and series prompts, plus the QGTM Content connector to run them with your QGTM credits.",
   "author": { "name": "QGTM Content", "url": "https://www.qgtmcontent.com" },
   "homepage": "https://github.com/handsonmusic/qgtm-creator-kit"
 }

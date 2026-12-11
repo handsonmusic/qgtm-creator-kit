@@ -1,6 +1,6 @@
 {
   "name": "qgtm-creator",
-  "version": "2026.12.11",
+  "version": "2026.1211.942",
   "description": "QGTM Creator Kit skills. Connect the QGTM connector with install.sh or: gemini mcp add --scope user --transport http --header \"Authorization: Bearer YOUR_TOKEN\" qgtm-content https://www.qgtmcontent.com/mcp",
   "contextFileName": "GEMINI.md"
 }

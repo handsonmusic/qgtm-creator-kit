@@ -30,17 +30,13 @@ If they only want the skills: `install.sh --skills-only` (or `install.ps1 -Skill
 
 **Check it worked:** after the restart, call the QGTM `get_balance` tool (free), or ask them to say "What is my QGTM credit balance?"
 
-## If you are Claude in Claude Code and prefer the plugin
+## If you are Claude in Claude Code
 
-```
-/plugin marketplace add handsonmusic/qgtm-creator-kit
-/plugin install qgtm-creator@qgtm
-```
-Then run `install.sh` once for the connector (or use `--skills-only` the other way around).
+Use `install.sh` above, not the plugin. The plugin's connector signs in through claude.ai, which works in Claude on the web, desktop and phone but not in Claude Code; `install.sh` connects Claude Code with the person's token instead.
 
 ## If you are a chat app (Claude web/desktop/phone, ChatGPT, Grok)
 
-You can't install files there. Walk the person through the short steps in README.md for their app: one skill upload or project file, plus adding the connector URL `https://www.qgtmcontent.com/mcp` with sign-in (OAuth). Give them the direct file link from README.md.
+You can't install files there. Walk the person through the short steps in README.md for their app. In Claude that is one plugin (Customize → Plugins → Add → Add marketplace → `handsonmusic/qgtm-creator-kit`). Elsewhere it is one skill upload or project file, plus adding the connector URL `https://www.qgtmcontent.com/mcp` with sign-in (OAuth). Give them the direct file link from README.md.
 
 ## Updating
 

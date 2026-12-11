@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "qgtm-content": { "type": "http", "url": "https://www.qgtmcontent.com/mcp" }
+  }
+}

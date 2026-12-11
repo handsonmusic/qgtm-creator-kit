@@ -23,9 +23,13 @@ The connector address for every app is:
 https://www.qgtmcontent.com/mcp
 ```
 
-### Claude (web, desktop, phone)
-1. **Skill:** download [ai-series-director.skill](https://github.com/handsonmusic/qgtm-creator-kit/raw/main/dist/ai-series-director.skill). In Claude: **Customize → Skills → + Add → Upload skill**, and pick the file.
-2. **Connector:** **Customize → Connectors → Add custom connector**. Name it *QGTM Content*, paste the address above, choose **OAuth → Automatic registration**, and sign in to QGTM when asked. In a chat, turn on QGTM Content from the **+** menu → Connectors.
+### Claude (web, desktop, phone) — one install, any plan including Free
+1. In Claude on the web or desktop, open **Customize → Plugins → Add → Add marketplace**, type `handsonmusic/qgtm-creator-kit`, and add it.
+2. Add **QGTM Creator**. On its page, under **Connectors**, connect **QGTM Content** and sign in to QGTM.
+
+That's the skill and the connector together, and new versions arrive by themselves. It works on Claude's Free plan too: Free allows one custom connector, and QGTM uses it. Skills need **Settings → Capabilities → Code execution and file creation** turned on.
+
+*Other way (two steps):* upload [ai-series-director.skill](https://github.com/handsonmusic/qgtm-creator-kit/raw/main/dist/ai-series-director.skill) in **Customize → Skills**, then add the address above in **Customize → Connectors → Add custom connector** with **OAuth** sign-in.
 
 ### ChatGPT
 - **Business, Enterprise or Edu workspace:**
@@ -48,6 +52,6 @@ With the connector on, also try the free check:
 ## Disconnect or update
 
 - **Disconnect:** in QGTM, open your account menu → **Connected apps** → **Disconnect**. Your files stay in your QGTM library.
-- **Update:** ask your AI to follow AGENT-INSTALL.md again, or re-download the files above.
+- **Update:** the Claude plugin updates itself. Elsewhere, ask your AI to follow AGENT-INSTALL.md again, or re-download the files above.
 
 Setup guides for each app: https://www.qgtmcontent.com/connect/guide

@@ -4,17 +4,27 @@
 #   ./build.sh && git add -A && git commit -m "Update skills" && git push
 set -euo pipefail
 cd "$(dirname "$0")"
-VERSION="$(date +%Y.%m.%d)"
+VERSION="$(date +%Y.%-m%d.%-H%M)"  # raised on every build so plugin installs update
 rm -rf dist plugins
 mkdir -p dist plugins/qgtm-creator/.claude-plugin
 
-# 1. Claude Code plugin (installed through the marketplace in .claude-plugin/)
+# 1. Claude plugin: skills + the QGTM connector in one install.
+#    claude.ai / Claude Desktop: Customize > Plugins > Add > Add marketplace > handsonmusic/qgtm-creator-kit
+#    The connector signs in with QGTM (OAuth); no token goes in this file.
 cp -R skills plugins/qgtm-creator/skills
+cat > plugins/qgtm-creator/.mcp.json <<EOF
+{
+  "mcpServers": {
+    "qgtm-content": { "type": "http", "url": "https://www.qgtmcontent.com/mcp" }
+  }
+}
+EOF
 cat > plugins/qgtm-creator/.claude-plugin/plugin.json <<EOF
 {
   "name": "qgtm-creator",
+  "displayName": "QGTM Creator",
   "version": "$VERSION",
-  "description": "QGTM Creator Kit: AI Series Director and other QGTM skills for writing AI film and series prompts, run through your QGTM Content credits.",
+  "description": "QGTM Creator Kit: the AI Series Director skill for writing AI film and series prompts, plus the QGTM Content connector to run them with your QGTM credits.",
   "author": { "name": "QGTM Content", "url": "https://www.qgtmcontent.com" },
   "homepage": "https://github.com/handsonmusic/qgtm-creator-kit"
 }
