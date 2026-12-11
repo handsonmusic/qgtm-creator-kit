@@ -1,0 +1,12 @@
+{
+  "name": "qgtm",
+  "owner": { "name": "QGTM Content", "url": "https://www.qgtmcontent.com" },
+  "metadata": { "description": "QGTM Creator Kit skills for Claude Code." },
+  "plugins": [
+    {
+      "name": "qgtm-creator",
+      "source": "./plugins/qgtm-creator",
+      "description": "AI Series Director and other QGTM skills for writing AI film and series prompts, run through your QGTM Content credits."
+    }
+  ]
+}
